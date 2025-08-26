@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Hawi Software Solutions (HSS) — Making a Better Future Through Technology</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hawi Software Solutions empowers businesses with world-class custom software, web and mobile development, ecommerce, QA, and IT consultancy—rooted in integrity, innovation, and client-centric solutions.">
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+<body class="antialiased text-zinc-100 bg-black font-['Inter'] overflow-x-hidden">
+  <!-- Background Gradients -->
+  <div class="pointer-events-none fixed inset-0 overflow-hidden">
+    <div class="absolute -top-44 left-1/2 -translate-x-1/2 w-[1200px] h-[1200px] rounded-full blur-3xl opacity-25 bg-[radial-gradient(closest-side,rgba(56,189,248,0.35),rgba(0,0,0,0))]"></div>
+    <div class="absolute bottom-0 right-0 w-[900px] h-[900px] translate-x-1/3 translate-y-1/3 rounded-full blur-3xl opacity-20 bg-[radial-gradient(closest-side,rgba(168,85,247,0.35),rgba(0,0,0,0))]"></div>
+    <div class="absolute top-1/3 left-0 w-[700px] h-[700px] -translate-x-1/3 -translate-y-1/3 rounded-full blur-3xl opacity-20 bg-[radial-gradient(closest-side,rgba(34,197,94,0.25),rgba(0,0,0,0))]"></div>
+  </div>
+
+  <!-- Top Bar -->
+  <header class="sticky top-0 z-50 backdrop-blur-xl bg-black/75 border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <span class="relative inline-flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-cyan-400 via-violet-500 to-emerald-400 shadow-lg">
+          <i data-lucide="circuit-board" class="w-4 h-4 text-white" style="stroke-width: 1.5;"></i>
+          <span class="absolute -inset-1 rounded-lg blur bg-gradient-to-br from-cyan-400 via-violet-500 to-emerald-400 opacity-20"></span>
+        </span>
+        <span class="text-lg font-semibold tracking-tight">Hawi Software Solutions</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="#services" class="text-sm font-medium text-zinc-400 hover:text-white transition">Services</a>
+        <a href="#products" class="text-sm font-medium text-zinc-400 hover:text-white transition">Products</a>
+        <a href="#process" class="text-sm font-medium text-zinc-400 hover:text-white transition">Process</a>
+        <a href="#why-us" class="text-sm font-medium text-zinc-400 hover:text-white transition">Why Us</a>
+        <a href="#about" class="text-sm font-medium text-zinc-400 hover:text-white transition">About</a>
+        <a href="#contact" class="text-sm font-medium text-zinc-400 hover:text-white transition">Contact</a>
+      </nav>
+      <div class="hidden sm:flex items-center gap-3">
+        <a href="https://hawisoftware.com" class="text-sm font-medium text-zinc-300 hover:text-white transition" target="_blank" rel="noopener">hawisoftware.com</a>
+        <a href="#contact" class="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 hover:bg-white/10 text-sm font-medium px-4 py-2 backdrop-blur">
+          <i data-lucide="calendar-plus" class="w-4 h-4" style="stroke-width: 1.5;"></i>
+          Request a Meeting
+        </a>
+      </div>
+      <button class="md:hidden inline-flex items-center justify-center h-9 w-9 rounded-xl border border-white/10 bg-white/5 hover:bg-white/10">
+        <i data-lucide="menu" class="w-5 h-5" style="stroke-width: 1.5;"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative z-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-20 sm:pt-28">
+      <div class="text-center">
+        <span class="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-4 py-2 text-xs sm:text-sm font-medium text-zinc-200 backdrop-blur">
+          <i data-lucide="sparkles" class="w-4 h-4 text-cyan-300" style="stroke-width: 1.5;"></i>
+          Integrity • Innovation • Client-first
+        </span>
+        <h1 class="mt-6 text-4xl sm:text-6xl md:text-7xl font-semibold tracking-tight leading-none">
+          Making a Better Future Through Technology
+        </h1>
+        <p class="mt-6 max-w-3xl mx-auto text-base sm:text-lg text-zinc-400">
+          Empowering businesses with world-class custom software, web and mobile development, ecommerce, QA, and IT consultancy—rooted in integrity, innovation, and client-centric solutions.
+        </p>
+        <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
+          <a href="#contact" class="group relative inline-flex items-center justify-center rounded-full px-6 py-3 text-base font-medium text-white transition-all border border-cyan-500/30 bg-gradient-to-b from-cyan-600/30 to-cyan-500/10 hover:from-cyan-600/40 hover:to-cyan-500/20 shadow-[inset_0_0_0_1px_rgba(255,255,255,0.06)]">
+            <span class="relative z-10 flex items-center gap-2">
+              Request a Meeting
+              <i data-lucide="arrow-right" class="w-4 h-4" style="stroke-width: 1.5;"></i>
+            </span>
+            <span class="absolute inset-0 rounded-full opacity-0 group-hover:opacity-100 transition bg-cyan-500/10"></span>
+          </a>
+          <a href="#services" class="inline-flex items-center gap-2 rounded-full px-6 py-3 text-base font-medium border border-white/15 bg-white/5 hover:bg-white/10 backdrop-blur">
+            <i data-lucide="layers" class="w-4 h-4" style="stroke-width: 1.5;"></i>
+            Explore Our Services
+          </a>
+        </div>
+      </div>
+
+      <!-- 3D Showcase -->
+      <div id="tilt-wrap" class="relative mt-14 sm:mt-20">
+        <div class="absolute inset-0 -top-10 mx-auto h-56 max-w-6xl rounded-3xl bg-gradient-to-r from-cyan-500/20 via-violet-500/15 to-emerald-400/20 blur-3xl"></div>
+        <div class="relative mx-auto rounded-3xl border border-white/10 bg-zinc-950/80 backdrop-blur-2xl shadow-2xl overflow-hidden" id="tilt-card" style="transform: perspective(1000px) rotateX(0deg) rotateY(0deg);">
+          <div class="grid grid-cols-1 lg:grid-cols-3">
+            <!-- Left column: highlights -->
+            <div class="p-6 sm:p-8 border-b lg:border-b-0 lg:border-r border-white/10">
+              <div class="flex items-center gap-3">
+                <div class="h-10 w-10 rounded-xl bg-gradient-to-br from-cyan-500 to-violet-600 flex items-center justify-center">
+                  <i data-lucide="shield-check" class="w-5 h-5 text-white" style="stroke-width: 1.5;"></i>
+                </div>
+                <div>
+                  <p class="text-sm font-medium text-white">Enterprise-grade</p>
+                  <p class="text-xs text-zinc-400">Secure • Scalable • Reliable</p>
+                </div>
+              </div>
+              <div class="mt-5 p-4 rounded-2xl bg-white/5 border border-white/10">
+                <div class="flex items-center gap-2">
+                  <span class="h-2 w-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                  <p class="text-xs text-zinc-400">24/7 delivery capability</p>
+                </div>
+              </div>
+              <div class="mt-4 p-4 rounded-2xl bg-white/5 border border-white/10">
+                <div class="flex items-center gap-2">
+                  <i data-lucide="lock" class="w-4 h-4 text-cyan-300" style="stroke-width: 1.5;"></i>
+                  <p class="text-xs text-zinc-400">Built-in security and compliance</p>
+                </div>
+              </div>
+            </div>
+            <!-- Center: message -->
+            <div class="p-6 sm:p-8">
+              <div class="flex items-start justify-between">
+                <div>
+                  <h3 class="text-2xl font-semibold tracking-tight">Hawi Software Solutions</h3>
+                  <p class="text-zinc-400 mt-1">Adama, Ethiopia • Global delivery partner</p>
+                </div>
+                <div class="h-10 w-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center">
+                  <i data-lucide="map-pin" class="w-4 h-4 text-white/80" style="stroke-width: 1.5;"></i>
+                </div>
+              </div>
+              <div class="mt-6 grid grid-cols-2 gap-3">
+                <div class="rounded-xl bg-gradient-to-br from-cyan-500/10 to-violet-600/10 border border-white/10 p-4">
+                  <div class="flex items-center gap-2">
+                    <i data-lucide="code-xml" class="w-4 h-4 text-cyan-300" style="stroke-width: 1.5;"></i>
+                    <p class="text-sm font-medium">Custom Software</p>
+                  </div>
+                  <p class="text-xs text-zinc-400 mt-1">Secure, multi-tenant, scalable</p>
+                </div>
+                <div class="rounded-xl bg-gradient-to-br from-emerald-500/10 to-cyan-600/10 border border-white/10 p-4">
+                  <div class="flex items-center gap-2">
+                    <i data-lucide="smartphone" class="w-4 h-4 text-emerald-300" style="stroke-width: 1.5;"></i>
+                    <p class="text-sm font-medium">Mobile & UX</p>
+                  </div>
+                  <p class="text-xs text-zinc-400 mt-1">Polished, accessible, intuitive</p>
+                </div>
+                <div class="rounded-xl bg-gradient-to-br from-violet-500/10 to-fuchsia-600/10 border border-white/10 p-4">
+                  <div class="flex items-center gap-2">
+                    <i data-lucide="shopping-bag" class="w-4 h-4 text-fuchsia-300" style="stroke-width: 1.5;"></i>
+                    <p class="text-sm font-medium">E-commerce</p>
+                  </div>
+                  <p class="text-xs text-zinc-400 mt-1">Growth-focused, seamless</p>
+                </div>
+                <div class="rounded-xl bg-gradient-to-br from-amber-500/10 to-orange-600/10 border border-white/10 p-4">
+                  <div class="flex items-center gap-2">
+                    <i data-lucide="test-tube" class="w-4 h-4 text-amber-300" style="stroke-width: 1.5;"></i>
+                    <p class="text-sm font-medium">QA & Testing</p>
+                  </div>
+                  <p class="text-xs text-zinc-400 mt-1">Automation • Performance</p>
+                </div>
+              </div>
+            </div>
+            <!-- Right: quick actions -->
+            <div class="p-6 sm:p-8 border-t lg:border-t-0 lg:border-l border-white/10 bg-zinc-900/40">
+              <h4 class="text-base font-semibold tracking-tight flex items-center gap-2">
+                <i data-lucide="bolt" class="w-4 h-4 text-yellow-300" style="stroke-width: 1.5;"></i>
+                Start in days, not months
+              </h4>
+              <p class="text-sm text-zinc-400 mt-2">Discovery, scope, and delivery with transparent milestones.</p>
+              <div class="mt-5 grid grid-cols-2 gap-3">
+                <a href="#process" class="p-3 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 transition flex flex-col gap-2">
+                  <i data-lucide="route" class="w-5 h-5 text-cyan-300" style="stroke-width: 1.5;"></i>
+                  <span class="text-xs font-medium">Our Process</span>
+                </a>
+                <a href="#contact" class="p-3 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 transition flex flex-col gap-2">
+                  <i data-lucide="handshake" class="w-5 h-5 text-emerald-300" style="stroke-width: 1.5;"></i>
+                  <span class="text-xs font-medium">Talk to Us</span>
+                </a>
+              </div>
+              <div class="mt-5 flex items-center gap-2 text-xs text-zinc-500">
+                <span class="h-2 w-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                Available for new engagements
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Floating service badges -->
+        <div class="hidden sm:block">
+          <div class="absolute -top-6 -left-4 sm:left-[-3rem]">
+            <div class="rounded-2xl bg-white/5 backdrop-blur-xl border border-white/10 p-3 hover:-translate-y-1 transition">
+              <div class="flex items-center gap-2">
+                <i data-lucide="server-cog" class="w-4 h-4 text-cyan-300" style="stroke-width: 1.5;"></i>
+                <span class="text-xs font-medium">Architecture</span>
+              </div>
+            </div>
+          </div>
+          <div class="absolute -top-6 right-0 sm:right-[-3rem]">
+            <div class="rounded-2xl bg-white/5 backdrop-blur-xl border border-white/10 p-3 hover:-translate-y-1 transition">
+              <div class="flex items-center gap-2">
+                <i data-lucide="cloud" class="w-4 h-4 text-violet-300" style="stroke-width: 1.5;"></i>
+                <span class="text-xs font-medium">Cloud</span>
+              </div>
+            </div>
+          </div>
+          <div class="absolute top-40 -right-2 sm:right-[-4rem]">
+            <div class="rounded-2xl bg-white/5 backdrop-blur-xl border border-white/10 p-3 hover:-translate-y-1 transition">
+              <div class="flex items-center gap-2">
+                <i data-lucide="gauge" class="w-4 h-4 text-emerald-300" style="stroke-width: 1.5;"></i>
+                <span class="text-xs font-medium">Performance</span>
+              </div>
+            </div>
+          </div>
+          <div class="absolute top-40 -left-2 sm:left-[-4rem]">
+            <div class="rounded-2xl bg-white/5 backdrop-blur-xl border border-white/10 p-3 hover:-translate-y-1 transition">
+              <div class="flex items-center gap-2">
+                <i data-lucide="shield" class="w-4 h-4 text-amber-300" style="stroke-width: 1.5;"></i>
+                <span class="text-xs font-medium">Security</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="relative z-10 pt-20 pb-16 sm:pt-28 sm:pb-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-10">
+        <div class="lg:col-span-2">
+          <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight">About Us</h2>
+          <p class="mt-4 text-zinc-300 text-base leading-relaxed">
+            Hawi Software Solutions (HSS) is a forward-thinking software firm based in Adama, Ethiopia. We guide customers into the next generation of business innovation with state-of-the-art automation, software development, and consultancy solutions. Backed by a team of highly skilled professionals and equipped with the latest managerial and IT tools, we deliver timely, high-quality results—24/7.
+          </p>
+          <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="rounded-2xl p-5 bg-white/5 border border-white/10">
+              <div class="flex items-center gap-2">
+                <i data-lucide="target" class="w-5 h-5 text-emerald-300" style="stroke-width: 1.5;"></i>
+                <h3 class="text-base font-semibold tracking-tight">Mission</h3>
+              </div>
+              <p class="text-sm text-zinc-400 mt-2">We create software that solves real-world challenges with passion, commitment, and dedication—benefiting our clients, community, and the world.</p>
+            </div>
+            <div class="rounded-2xl p-5 bg-white/5 border border-white/10">
+              <div class="flex items-center gap-2">
+                <i data-lucide="eye" class="w-5 h-5 text-cyan-300" style="stroke-width: 1.5;"></i>
+                <h3 class="text-base font-semibold tracking-tight">Vision</h3>
+              </div>
+              <p class="text-sm text-zinc-400 mt-2">To become a world-class provider of reliable, client-focused software and technology solutions.</p>
+            </div>
+          </div>
+          <div class="mt-6">
+            <h4 class="text-base font-semibold tracking-tight">Core Values</h4>
+            <div class="mt-3 flex flex-wrap items-center gap-2">
+              <span class="px-3 py-1 rounded-full text-xs font-medium bg-white/5 border border-white/10">Honesty</span>
+              <span class="px-3 py-1 rounded-full text-xs font-medium bg-white/5 border border-white/10">Accountability</span>
+              <span class="px-3 py-1 rounded-full text-xs font-medium bg-white/5 border border-white/10">Wisdom</span>
+              <span class="px-3 py-1 rounded-full text-xs font-medium bg-white/5 border border-white/10">Innovation</span>
+              <span class="px-3 py-1 rounded-full text-xs font-medium bg-white/5 border border-white/10">Integrity</span>
+            </div>
+          </div>
+        </div>
+        <div class="lg:col-span-1">
+          <div class="rounded-2xl border border-white/10 bg-zinc-900/40 backdrop-blur p-6">
+            <div class="flex items-center gap-2">
+              <i data-lucide="users-2" class="w-5 h-5 text-violet-300" style="stroke-width: 1.5;"></i>
+              <h3 class="text-base font-semibold tracking-tight">Leadership</h3>
+            </div>
+            <p class="text-sm text-zinc-400 mt-2">Our leadership team brings deep expertise in software engineering, product strategy, and digital transformation.</p>
+            <div class="mt-4 p-4 rounded-xl bg-white/5 border border-white/10">
+              <div class="flex items-center gap-3">
+                <div class="h-10 w-10 rounded-lg bg-gradient-to-br from-violet-500 to-cyan-500 flex items-center justify-center text-sm font-medium">H</div>
+                <div>
+                  <p class="text-sm font-medium">HSS Leadership</p>
+                  <p class="text-xs text-zinc-500">Profiles coming soon</p>
+                </div>
+              </div>
+            </div>
+            <a href="https://hawisoftware.com" target="_blank" rel="noopener" class="mt-5 inline-flex items-center gap-2 text-sm font-medium text-cyan-300 hover:text-cyan-200">
+              Visit Website
+              <i data-lucide="external-link" class="w-4 h-4" style="stroke-width: 1.5;"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="relative z-10 pt-10 pb-16 sm:pb-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between">
+        <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight">Services</h2>
+        <a href="#contact" class="hidden sm:inline-flex items-center gap-2 text-sm font-medium text-zinc-300 hover:text-white">
+          Get a tailored plan
+          <i data-lucide="arrow-right" class="w-4 h-4" style="stroke-width: 1.5;"></i>
+        </a>
+      </div>
+
+      <div class="mt-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- 1. Custom Software -->
+        <div class="rounded-2xl border border-white/10 bg-white/5 backdrop-blur hover:bg-white/10 transition p-6">
+          <div class="flex items-center gap-3">
+            <div class="h-10 w-10 rounded-xl bg-gradient-to-br from-cyan-500 to-violet-600 flex items-center justify-center">
+              <i data-lucide="box" class="w-5 h-5 text-white" style="stroke-width: 1.5;"></i>
+            </div>
+            <h3 class="text-lg font-semibold tracking-tight">Custom Software Development</h3>
+          </div>
+          <p class="text-sm text-zinc-400 mt-3">We design, build, and maintain secure, scalable, and multi-tenant software tailored to your needs. Full ownership and built-in security.</p>
+          <ul class="mt-4 space-y-2 text-sm text-zinc-300">
+            <li class="flex items-center gap-2"><i data-lucide="shield" class="w-4 h-4 text-cyan-300" style="stroke-width: 1.5;"></i> Highly secure and bespoke</li>
+            <li class="flex items-center gap-2"><i data-lucide="key-round" class="w-4 h-4 text-cyan-300" style="stroke-width: 1.5;"></i> Full control, no licensing fees</li>
+            <li class="flex items-center gap-2"><i data-lucide="rotate-cw" class="w-4 h-4 text-cyan-300" style="stroke-width: 1.5;"></i> Ongoing support and adaptability</li>
+          </ul>
+          <div class="mt-5">
+            <p class="text-xs font-medium text-zinc-400 uppercase tracking-wide">Process</p>
+            <div class="mt-2 flex flex-wrap gap-2">
+              <span class="px-2.5 py-1 rounded-full text-[11px] bg-zinc-900/60 border border-white/10">Project Initiation</span>
+              <span class="px-2.5 py-1 rounded-full text-[11px] bg-zinc-900/60 border border-white/10">Business Analysis</span>
+              <span class="px-2.5 py-1 rounded-full text-[11px] bg-zinc-900/60 border border-white/10">Design Concept</span>
+              <span class="px-2.5 py-1 rounded-full text-[11px] bg-zinc-900/60 border border-white/10">Implementation</span>
+              <span class="px-2.5 py-1 rounded-full text-[11px] bg-zinc-900/60 border border-white/10">QA & Testing</span>
+              <span class="px-2.5 py-1 rounded-full text-[11px] bg-zinc-900/60 border border-white/10">Deployment & Support</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Web Development -->
+        <div class="rounded-2xl border border-white/10 bg-white/5 backdrop-blur hover:bg-white/10 transition p-6">
+          <div class="flex items-center gap-3">
+            <div class="h-10 w-10 rounded-xl bg-gradient-to-br from-emerald-500 to-cyan-600 flex items-center justify-center">
+              <i data-lucide="globe" class="w-5 h-5 text-white" style="stroke-width: 1.5;"></i>
+            </div>
+            <h3 class="text-lg font-semibold tracking-tight">Web Development</h3>
+          </div>
+          <p class="text-sm text-zinc-400 mt-3">From startups to enterprises, we build fast, secure, and maintainable web apps using modern front-end and back-end technologies.</p>
+          <ul class="mt-4 space-y-2 text-sm text-zinc-300">
+            <li class="flex items-center gap-2"><i data-lucide="smartphone" class="w-4 h-4 text-emerald-300" style="stroke-width: 1.5;"></i> Responsive, device-optimized UI</li>
+            <li class="flex items-center gap-2"><i data-lucide="fingerprint" class="w-4 h-4 text-emerald-300" style="stroke-width: 1.5;"></i> Performance, usability, security</li>
+          </ul>
+          <p class="mt-4 text-[11px] text-zinc-400">Workflow: Research → Design → Development → Testing → Launch → Review & Support</p>
+        </div>
+
+        <!-- 3. Mobile + UI/UX -->
+        <div class="rounded-2xl border border-white/10 bg-white/5 backdrop-blur hover:bg-white/10 transition p-6">
+          <div class="flex items-center gap-3">
+            <div class="h-10 w-10 rounded-xl bg-gradient-to-br from-violet-500 to-fuchsia-600 flex items-center justify-center">
+              <i data-lucide="smartphone-nfc" class="w-5 h-5 text-white" style="stroke-width: 1.5;"></i>
+            </div>
+            <h3 class="text-lg font-semibold tracking-tight">Mobile & UI/UX Design</h3>
+          </div>
+          <p class="text-sm text-zinc-400 mt-3">Build intuitive, cross-platform mobile experiences with performance, security, and polish. We create accessible, delightful interfaces.</p>
+          <ul class="mt-4 space-y-2 text-sm text-zinc-300">
+            <li class="flex items-center gap-2"><i data-lucide="sparkles" class="w-4 h-4 text-violet-300" style="stroke-width: 1.5;"></i> Cross-platform excellence</li>
+            <li class="flex items-center gap-2"><i data-lucide="accessibility" class="w-4 h-4 text-violet-300" style="stroke-width: 1.5;"></i> Accessibility-first design</li>
+          </ul>
+        </div>
+
+        <!-- 4. E-commerce -->
+        <div class="rounded-2xl border border-white/10 bg-white/5 backdrop-blur hover:bg-white/10 transition p-6">
+          <div class="flex items-center gap-3">
+            <div class="h-10 w-10 rounded-xl bg-gradient-to-br from-fuchsia-500 to-rose-600 flex items-center justify-center">
+              <i data-lucide="shopping-cart" class="w-5 h-5 text-white" style="stroke-width: 1.5;"></i>
+            </div>
+            <h3 class="text-lg font-semibold tracking-tight">E-commerce Development</h3>
+          </div>
+          <p class="text-sm text-zinc-400 mt-3">Launch or optimize online stores from scratch—focused on growth, UX, and conversions across all devices.</p>
+          <ul class="mt-4 space-y-2 text-sm text-zinc-300">
+            <li class="flex items-center gap-2"><i data-lucide="screen-share" class="w-4 h-4 text-fuchsia-300" style="stroke-width: 1.5;"></i> Responsive design, cross-device</li>
+            <li class="flex items-center gap-2"><i data-lucide="waypoints" class="w-4 h-4 text-fuchsia-300" style="stroke-width: 1.5;"></i> Seamless browse to checkout</li>
+            <li class="flex items-center gap-2"><i data-lucide="file-cog" class="w-4 h-4 text-fuchsia-300" style="stroke-width: 1.5;"></i> Easy product & content management</li>
+          </ul>
+          <p class="mt-4 text-[11px] text-zinc-400">Process: Research → Design → Development → Testing → Launch → Monitoring & Maintenance</p>
+        </div>
+
+        <!-- 5. QA & Testing -->
+        <div class="rounded-2xl border border-white/10 bg-white/5 backdrop-blur hover:bg-white/10 transition p-6">
+          <div class="flex items-center gap-3">
+            <div class="h-10 w-10 rounded-xl bg-gradient-to-br from-amber-500 to-orange-600 flex items-center justify-center">
+              <i data-lucide="beaker" class="w-5 h-5 text-white" style="stroke-width: 1.5;"></i>
+            </div>
+            <h3 class="text-lg font-semibold tracking-tight">Quality Assurance & Testing</h3>
+          </div>
+          <p class="text-sm text-zinc-400 mt-3">Ensure your software is secure, reliable, and glitch-free—manual and automated testing.</p>
+          <ul class="mt-4 grid grid-cols-2 gap-2 text-sm text-zinc-300">
+            <li class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-amber-300" style="stroke-width: 1.5;"></i> Functional</li>
+            <li class="flex items-center gap-2"><i data-lucide="gauge" class="w-4 h-4 text-amber-300" style="stroke-width: 1.5;"></i> Performance</li>
+            <li class="flex items-center gap-2"><i data-lucide="mouse-pointer-square" class="w-4 h-4 text-amber-300" style="stroke-width: 1.5;"></i> Usability</li>
+            <li class="flex items-center gap-2"><i data-lucide="monitor-smartphone" class="w-4 h-4 text-amber-300" style="stroke-width: 1.5;"></i> Compatibility</li>
+            <li class="flex items-center gap-2"><i data-lucide="rotate-ccw" class="w-4 h-4 text-amber-300" style="stroke-width: 1.5;"></i> Regression</li>
+            <li class="flex items-center gap-2"><i data-lucide="bot" class="w-4 h-4 text-amber-300" style="stroke-width: 1.5;"></i> Automation</li>
+          </ul>
+          <p class="mt-4 text-[11px] text-zinc-400">Tools: Selenium, Appium, Jenkins</p>
+          <p class="mt-1 text-[11px] text-zinc-400">Workflow: Requirement Analysis → Test Planning → Test Cases → Environment → Execution → Report & Metrics → Closure</p>
+        </div>
+
+        <!-- 6. Software Consultancy -->
+        <div class="rounded-2xl border border-white/10 bg-white/5 backdrop-blur hover:bg-white/10 transition p-6">
+          <div class="flex items-center gap-3">
+            <div class="h-10 w-10 rounded-xl bg-gradient-to-br from-blue-500 to-indigo-600 flex items-center justify-center">
+              <i data-lucide="briefcase" class="w-5 h-5 text-white" style="stroke-width: 1.5;"></i>
+            </div>
+            <h3 class="text-lg font-semibold tracking-tight">Software Consultancy</h3>
+          </div>
+          <p class="text-sm text-zinc-400 mt-3">Make smarter IT decisions—guided by expert strategy, modernization, and architecture.</p>
+          <ul class="mt-4 space-y-2 text-sm text-zinc-300">
+            <li class="flex items-center gap-2"><i data-lucide="file-search-2" class="w-4 h-4 text-blue-300" style="stroke-width: 1.5;"></i> Audits & assessments</li>
+            <li class="flex items-center gap-2"><i data-lucide="cloud-upload" class="w-4 h-4 text-blue-300" style="stroke-width: 1.5;"></i> Modernization & cloud</li>
+            <li class="flex items-center gap-2"><i data-lucide="spline" class="w-4 h-4 text-blue-300" style="stroke-width: 1.5;"></i> Architecture redesign</li>
+            <li class="flex items-center gap-2"><i data-lucide="users" class="w-4 h-4 text-blue-300" style="stroke-width: 1.5;"></i> Mentorship / augmentation</li>
+          </ul>
+          <p class="mt-4 text-[11px] text-zinc-400">Flow: Discovery → Assessment → Solution → Follow-up & Support</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section id="products" class="relative z-10 pt-10 pb-16 sm:pb-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between">
+        <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight">Products</h2>
+      </div>
+      <div class="mt-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <div class="flex items-center gap-3">
+            <i data-lucide="graduation-cap" class="w-5 h-5 text-cyan-300" style="stroke-width: 1.5;"></i>
+            <h3 class="text-lg font-semibold tracking-tight">Education Management System (Estudent)</h3>
+          </div>
+          <p class="text-sm text-zinc-400 mt-2">For primary, secondary, and higher education institutions.</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <div class="flex items-center gap-3">
+            <i data-lucide="video" class="w-5 h-5 text-emerald-300" style="stroke-width: 1.5;"></i>
+            <h3 class="text-lg font-semibold tracking-tight">Learning Management System (LMS)</h3>
+          </div>
+          <p class="text-sm text-zinc-400 mt-2">Deliver engaging online courses with ease.</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <div class="flex items-center gap-3">
+            <i data-lucide="id-card" class="w-5 h-5 text-violet-300" style="stroke-width: 1.5;"></i>
+            <h3 class="text-lg font-semibold tracking-tight">Human Resource Management System</h3>
+          </div>
+          <p class="text-sm text-zinc-400 mt-2">Streamline staff and HR workflows.</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <div class="flex items-center gap-3">
+            <i data-lucide="archive" class="w-5 h-5 text-amber-300" style="stroke-width: 1.5;"></i>
+            <h3 class="text-lg font-semibold tracking-tight">Record Management Systems</h3>
+          </div>
+          <p class="text-sm text-zinc-400 mt-2">Organize and govern critical data effectively.</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <div class="flex items-center gap-3">
+            <i data-lucide="layout-dashboard" class="w-5 h-5 text-rose-300" style="stroke-width: 1.5;"></i>
+            <h3 class="text-lg font-semibold tracking-tight">Business Websites</h3>
+          </div>
+          <p class="text-sm text-zinc-400 mt-2">Tailored sites for diverse needs and industries.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process Timeline -->
+  <section id="process" class="relative z-10 pt-10 pb-16 sm:pb-24">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight text-center">How We Work</h2>
+      <p class="text-zinc-400 text-center mt-3">Transparent steps from discovery to delivery.</p>
+      <div class="mt-10">
+        <div class="relative">
+          <div class="absolute left-0 right-0 top-1/2 -translate-y-1/2 h-px bg-gradient-to-r from-transparent via-white/20 to-transparent"></div>
+          <div class="grid grid-cols-1 sm:grid-cols-4 gap-6">
+            <div class="relative text-center">
+              <div class="mx-auto h-12 w-12 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center">
+                <i data-lucide="list-checks" class="w-5 h-5 text-cyan-300" style="stroke-width: 1.5;"></i>
+              </div>
+              <h3 class="mt-3 text-sm font-semibold tracking-tight">Choose a Service</h3>
+              <p class="mt-1 text-xs text-zinc-400">Select from our catalog.</p>
+            </div>
+            <div class="relative text-center">
+              <div class="mx-auto h-12 w-12 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center">
+                <i data-lucide="calendar-clock" class="w-5 h-5 text-emerald-300" style="stroke-width: 1.5;"></i>
+              </div>
+              <h3 class="mt-3 text-sm font-semibold tracking-tight">Request a Meeting</h3>
+              <p class="mt-1 text-xs text-zinc-400">We clarify goals and scope.</p>
+            </div>
+            <div class="relative text-center">
+              <div class="mx-auto h-12 w-12 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center">
+                <i data-lucide="file-badge-2" class="w-5 h-5 text-violet-300" style="stroke-width: 1.5;"></i>
+              </div>
+              <h3 class="mt-3 text-sm font-semibold tracking-tight">Receive a Custom Plan</h3>
+              <p class="mt-1 text-xs text-zinc-400">Clear milestones and investment.</p>
+            </div>
+            <div class="relative text-center">
+              <div class="mx-auto h-12 w-12 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center">
+                <i data-lucide="rocket" class="w-5 h-5 text-amber-300" style="stroke-width: 1.5;"></i>
+              </div>
+              <h3 class="mt-3 text-sm font-semibold tracking-tight">We Make It Happen</h3>
+              <p class="mt-1 text-xs text-zinc-400">Build, test, launch, support.</p>
+            </div>
+          </div>
+        </div>
+        <div class="mt-8 text-center">
+          <a href="#contact" class="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 hover:bg-white/10 px-5 py-2.5 text-sm font-medium">
+            Start your project
+            <i data-lucide="chevron-right" class="w-4 h-4" style="stroke-width: 1.5;"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section id="why-us" class="relative z-10 pt-10 pb-16 sm:pb-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight">Why Choose Hawi Software Solutions?</h2>
+      <div class="mt-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <div class="flex items-center gap-3">
+            <i data-lucide="heart-handshake" class="w-5 h-5 text-emerald-300" style="stroke-width: 1.5;"></i>
+            <h3 class="text-base font-semibold tracking-tight">Human-Centric Innovation</h3>
+          </div>
+          <p class="text-sm text-zinc-400 mt-2">We bring passion and practical solutions together.</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <div class="flex items-center gap-3">
+            <i data-lucide="scan-line" class="w-5 h-5 text-cyan-300" style="stroke-width: 1.5;"></i>
+            <h3 class="text-base font-semibold tracking-tight">Process Transparency</h3>
+          </div>
+          <p class="text-sm text-zinc-400 mt-2">Stay informed from discovery to delivery.</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <div class="flex items-center gap-3">
+            <i data-lucide="ferris-wheel" class="w-5 h-5 text-violet-300" style="stroke-width: 1.5;"></i>
+            <h3 class="text-base font-semibold tracking-tight">Tailored Solutions</h3>
+          </div>
+          <p class="text-sm text-zinc-400 mt-2">Your needs drive our design.</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <div class="flex items-center gap-3">
+            <i data-lucide="shield-check" class="w-5 h-5 text-amber-300" style="stroke-width: 1.5;"></i>
+            <h3 class="text-base font-semibold tracking-tight">Reliable QA & Support</h3>
+          </div>
+          <p class="text-sm text-zinc-400 mt-2">Performance secured via thorough testing and maintenance.</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <div class="flex items-center gap-3">
+            <i data-lucide="compass" class="w-5 h-5 text-rose-300" style="stroke-width: 1.5;"></i>
+            <h3 class="text-base font-semibold tracking-tight">Strategic Guidance</h3>
+          </div>
+          <p class="text-sm text-zinc-400 mt-2">Beyond delivery, we consult for long-term success.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Case Studies / Testimonials Placeholder -->
+  <section class="relative z-10 pt-10 pb-16 sm:pb-24">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between">
+        <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight">Case Studies & Testimonials</h2>
+        <span class="hidden sm:inline-flex items-center gap-2 text-xs text-zinc-400">
+          <i data-lucide="clock" class="w-4 h-4" style="stroke-width: 1.5;"></i>
+          New stories coming soon
+        </span>
+      </div>
+      <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="rounded-2xl border border-dashed border-white/15 bg-white/5 p-6">
+          <div class="flex items-center gap-3">
+            <i data-lucide="folder-open" class="w-5 h-5 text-cyan-300" style="stroke-width: 1.5;"></i>
+            <h3 class="text-base font-semibold tracking-tight">FinTech Platform</h3>
+          </div>
+          <p class="text-sm text-zinc-400 mt-2">Scalable, secure transactions at volume.</p>
+        </div>
+        <div class="rounded-2xl border border-dashed border-white/15 bg-white/5 p-6">
+          <div class="flex items-center gap-3">
+            <i data-lucide="building-2" class="w-5 h-5 text-emerald-300" style="stroke-width: 1.5;"></i>
+            <h3 class="text-base font-semibold tracking-tight">GovTech Records</h3>
+          </div>
+          <p class="text-sm text-zinc-400 mt-2">Reliable, compliant record systems.</p>
+        </div>
+        <div class="rounded-2xl border border-dashed border-white/15 bg-white/5 p-6">
+          <div class="flex items-center gap-3">
+            <i data-lucide="school" class="w-5 h-5 text-violet-300" style="stroke-width: 1.5;"></i>
+            <h3 class="text-base font-semibold tracking-tight">Education Suite</h3>
+          </div>
+          <p class="text-sm text-zinc-400 mt-2">End-to-end LMS + Estudent rollout.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Location -->
+  <section id="contact" class="relative z-10 pt-10 pb-20 sm:pb-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+        <!-- Contact Details -->
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6 sm:p-8">
+          <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight">Contact & Location</h2>
+          <div class="mt-6 space-y-4 text-sm">
+            <div class="flex items-start gap-3">
+              <div class="h-9 w-9 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center">
+                <i data-lucide="map-pin" class="w-4 h-4 text-white/90" style="stroke-width: 1.5;"></i>
+              </div>
+              <div>
+                <p class="text-zinc-300">Head Office</p>
+                <p class="text-zinc-400">Shoa Bakery Building #417, Adama, Ethiopia</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="h-9 w-9 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center">
+                <i data-lucide="phone" class="w-4 h-4 text-white/90" style="stroke-width: 1.5;"></i>
+              </div>
+              <div>
+                <p class="text-zinc-300">Phone</p>
+                <a href="tel:+251900276031" class="text-zinc-400 hover:text-white">+251 900 276 031</a>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="h-9 w-9 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center">
+                <i data-lucide="mail" class="w-4 h-4 text-white/90" style="stroke-width: 1.5;"></i>
+              </div>
+              <div>
+                <p class="text-zinc-300">Email</p>
+                <a href="mailto:info@hawisoftware.com" class="text-zinc-400 hover:text-white">info@hawisoftware.com</a>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="h-9 w-9 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center">
+                <i data-lucide="globe-2" class="w-4 h-4 text-white/90" style="stroke-width: 1.5;"></i>
+              </div>
+              <div>
+                <p class="text-zinc-300">Website</p>
+                <a href="https://hawisoftware.com" target="_blank" rel="noopener" class="text-zinc-400 hover:text-white">hawisoftware.com</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Map Placeholder -->
+          <div class="mt-6 rounded-2xl border border-white/10 bg-gradient-to-br from-cyan-500/10 via-violet-500/10 to-emerald-400/10 p-4">
+            <div class="rounded-xl bg-black/40 border border-white/10 h-56 sm:h-64 w-full flex items-center justify-center">
+              <div class="text-center">
+                <i data-lucide="map" class="w-6 h-6 mx-auto text-white/80" style="stroke-width: 1.5;"></i>
+                <p class="mt-2 text-xs text-zinc-400">Map preview</p>
+                <a href="https://maps.google.com?q=Adama,Ethiopia" target="_blank" rel="noopener" class="mt-3 inline-flex items-center gap-2 text-xs text-cyan-300 hover:text-cyan-200">
+                  Open in Maps
+                  <i data-lucide="external-link" class="w-4 h-4" style="stroke-width: 1.5;"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6 sm:p-8">
+          <h3 class="text-xl sm:text-2xl font-semibold tracking-tight">Request a Meeting</h3>
+          <p class="text-sm text-zinc-400 mt-2">Tell us about your goals—our team will get back within 1 business day.</p>
+          <form class="mt-6 space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="text-xs text-zinc-400">Full Name</label>
+                <input type="text" class="mt-1 w-full rounded-xl bg-black/30 border border-white/10 px-3 py-2 text-sm outline-none focus:border-cyan-500/40" placeholder="Jane Doe">
+              </div>
+              <div>
+                <label class="text-xs text-zinc-400">Company</label>
+                <input type="text" class="mt-1 w-full rounded-xl bg-black/30 border border-white/10 px-3 py-2 text-sm outline-none focus:border-cyan-500/40" placeholder="Your Company">
+              </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="text-xs text-zinc-400">Email</label>
+                <input type="email" class="mt-1 w-full rounded-xl bg-black/30 border border-white/10 px-3 py-2 text-sm outline-none focus:border-cyan-500/40" placeholder="you@company.com">
+              </div>
+              <div>
+                <label class="text-xs text-zinc-400">Phone</label>
+                <input type="tel" class="mt-1 w-full rounded-xl bg-black/30 border border-white/10 px-3 py-2 text-sm outline-none focus:border-cyan-500/40" placeholder="+251 ...">
+              </div>
+            </div>
+            <div>
+              <label class="text-xs text-zinc-400">Service Interest</label>
+              <select class="mt-1 w-full rounded-xl bg-black/30 border border-white/10 px-3 py-2 text-sm outline-none focus:border-cyan-500/40 text-zinc-300">
+                <option class="bg-black">Custom Software</option>
+                <option class="bg-black">Web Development</option>
+                <option class="bg-black">Mobile & UI/UX</option>
+                <option class="bg-black">E-commerce</option>
+                <option class="bg-black">QA & Testing</option>
+                <option class="bg-black">Software Consultancy</option>
+              </select>
+            </div>
+            <div>
+              <label class="text-xs text-zinc-400">Project Brief</label>
+              <textarea rows="4" class="mt-1 w-full rounded-xl bg-black/30 border border-white/10 px-3 py-2 text-sm outline-none focus:border-cyan-500/40" placeholder="Goals, timeline, budget..."></textarea>
+            </div>
+            <button type="button" class="w-full inline-flex items-center justify-center gap-2 rounded-xl border border-cyan-500/30 bg-gradient-to-b from-cyan-600/30 to-cyan-500/10 hover:from-cyan-600/40 hover:to-cyan-500/20 px-4 py-2.5 text-sm font-medium">
+              <i data-lucide="send" class="w-4 h-4" style="stroke-width: 1.5;"></i>
+              Submit Request
+            </button>
+          </form>
+          <p class="mt-3 text-[11px] text-zinc-500">By submitting, you agree to be contacted about your request.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="relative z-10 border-t border-white/10 bg-zinc-900/50 backdrop-blur">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-cyan-400 via-violet-500 to-emerald-400">
+              <i data-lucide="circuit-board" class="w-4 h-4 text-white" style="stroke-width: 1.5;"></i>
+            </span>
+            <span class="text-lg font-semibold tracking-tight">Hawi Software Solutions</span>
+          </div>
+          <p class="text-sm text-zinc-400 mt-3">
+            Building reliable, secure, and scalable solutions—shaped by integrity and innovation.
+          </p>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-3">Explore</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#services" class="text-zinc-400 hover:text-white">Services</a></li>
+            <li><a href="#products" class="text-zinc-400 hover:text-white">Products</a></li>
+            <li><a href="#process" class="text-zinc-400 hover:text-white">Process</a></li>
+            <li><a href="#why-us" class="text-zinc-400 hover:text-white">Why Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-3">Company</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#about" class="text-zinc-400 hover:text-white">About</a></li>
+            <li><a href="#contact" class="text-zinc-400 hover:text-white">Contact</a></li>
+            <li><a href="https://hawisoftware.com" target="_blank" rel="noopener" class="text-zinc-400 hover:text-white">Website</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-3">Get in touch</h4>
+          <ul class="space-y-2 text-sm">
+            <li class="flex items-center gap-2"><i data-lucide="phone" class="w-4 h-4" style="stroke-width:1.5;"></i> <a href="tel:+251900276031" class="text-zinc-400 hover:text-white">+251 900 276 031</a></li>
+            <li class="flex items-center gap-2"><i data-lucide="mail" class="w-4 h-4" style="stroke-width:1.5;"></i> <a href="mailto:info@hawisoftware.com" class="text-zinc-400 hover:text-white">info@hawisoftware.com</a></li>
+            <li class="flex items-center gap-2"><i data-lucide="map-pin" class="w-4 h-4" style="stroke-width:1.5;"></i> <span class="text-zinc-400">Adama, Ethiopia</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-10 pt-6 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-4">
+        <p class="text-xs text-zinc-500">© 2024 Hawi Software Solutions. All rights reserved.</p>
+        <div class="flex items-center gap-5">
+          <a href="#" class="text-zinc-400 hover:text-white text-sm">Privacy</a>
+          <a href="#" class="text-zinc-400 hover:text-white text-sm">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    // Icons
+    lucide.createIcons();
+
+    // 3D tilt effect for showcase
+    const tiltWrap = document.getElementById('tilt-wrap');
+    const tiltCard = document.getElementById('tilt-card');
+    if (tiltWrap && tiltCard) {
+      tiltWrap.addEventListener('mousemove', (e) => {
+        const rect = tiltWrap.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        const centerX = rect.width / 2;
+        const centerY = rect.height / 2;
+        const rotateX = ((y - centerY) / centerY) * -5;
+        const rotateY = ((x - centerX) / centerX) * 5;
+        tiltCard.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+      });
+      tiltWrap.addEventListener('mouseleave', () => {
+        tiltCard.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg)';
+      });
+    }
+
+    // Smooth anchor scroll
+    document.querySelectorAll('a[href^="#"]').forEach((a) => {
+      a.addEventListener('click', (e) => {
+        const id = a.getAttribute('href');
+        if (id.length > 1) {
+          const el = document.querySelector(id);
+          if (el) {
+            e.preventDefault();
+            window.scrollTo({ top: el.offsetTop - 72, behavior: 'smooth' });
+          }
+        }
+      });
+    });
+  </script>
+</body>
+</html>
